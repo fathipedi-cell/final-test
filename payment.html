@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>پرداخت | باشگاه پدرام</title>
+    <link rel="stylesheet" href="css/theme.css" />
+  </head>
+  <body>
+    <header>
+      <h1>پرداخت برنامه تمرینی</h1>
+    </header>
+
+    <section class="payment-container">
+      <div class="payment-card">
+        <h2>جزئیات پرداخت</h2>
+        <p id="selected-plan">برنامه انتخابی: ...</p>
+        <p id="plan-price">مبلغ: ... تومان</p>
+
+        <form id="paymentForm">
+          <input type="text" placeholder="نام کامل" required />
+          <input type="text" placeholder="شماره کارت" required />
+          <input type="text" placeholder="CVV2" required />
+          <input type="text" placeholder="تاریخ انقضا" required />
+          <button type="submit" class="pay-btn">پرداخت</button>
+        </form>
+        <div id="payment-message"></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 باشگاه پدرام | طراحی و توسعه</p>
+    </footer>
+
+    <script src="js/payment.js"></script>
+  </body>
+</html>
